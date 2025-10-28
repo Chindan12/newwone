@@ -1,2 +1,2 @@
-a
+print("hello world")
 
